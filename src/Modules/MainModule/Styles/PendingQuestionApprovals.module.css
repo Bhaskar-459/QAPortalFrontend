@@ -1,0 +1,165 @@
+.container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header {
+  color: #2c3e50;
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.noPendingMessage {
+  text-align: center;
+  color: #6c757d;
+  font-size: 16px;
+  padding: 40px 20px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.table {
+  width: 100%;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e9ecef;
+}
+
+.tableHead {
+  background: #667eea;
+}
+
+.tableHeader {
+  color: white;
+  font-weight: 600;
+  padding: 12px 8px;
+  text-align: left;
+  font-size: 12px;
+}
+
+.tableRow {
+  border-bottom: 1px solid #e9ecef;
+}
+
+.tableRow:hover {
+  background-color: #f8f9fa;
+}
+
+.tableCell {
+  padding: 12px 8px;
+  color: #495057;
+  font-size: 14px;
+}
+
+.questionCell {
+  max-width: 300px;
+  word-wrap: break-word;
+}
+
+.statusCell {
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.statusPending {
+  color: #ffc107;
+}
+
+.statusApproved {
+  color: #28a745;
+}
+
+.statusRejected {
+  color: #dc3545;
+}
+
+.actionsCell {
+  position: relative;
+  min-width: 150px;
+}
+
+.actionsButtons {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.actionButton {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.approveButton {
+  background: #28a745;
+  color: white;
+}
+
+.approveButton:hover {
+  background: #218838;
+}
+
+.rejectButton {
+  background: #dc3545;
+  color: white;
+}
+
+.rejectButton:hover {
+  background: #c82333;
+}
+
+.commentSection {
+  background: white;
+  padding: 12px;
+  border: 1px solid #e9ecef;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-top: 8px;
+  position: relative;
+  z-index: 100;
+}
+
+.commentInput {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  margin-bottom: 8px;
+  box-sizing: border-box;
+}
+
+.commentInput:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.submitButton {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+}
+
+.submitButton:hover {
+  background: #0056b3;
+}
+
+.loading {
+  text-align: center;
+  color: #6c757d;
+  font-size: 16px;
+  padding: 40px 20px;
+}
